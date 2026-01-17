@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Git & GitHub Basics for Class Projects — Free Workshop</title>
+    <meta
+      name="description"
+      content="A free, in-person workshop that makes Git & GitHub feel clear: learn the core workflow and commands to confidently use version control for class projects."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <nav class="top-nav" aria-label="Primary">
+        <a class="top-register" href="#register">Register</a>
+      </nav>
+
+      <div class="container">
+        <p class="eyebrow">Free, in-person workshop</p>
+        <h1>Git & GitHub Basics for Class Projects</h1>
+        <p class="tagline">
+          Learn the core Git workflow (without the confusion) so you can start, save,
+          and submit class projects with confidence.
+        </p>
+
+        <div class="details" aria-label="Workshop details">
+          <div class="detail-card">
+            <p class="detail-label">Date &amp; time</p>
+            <p class="detail-value">February 26 • 4:30–6:30 PM (PST)</p>
+          </div>
+          <div class="detail-card">
+            <p class="detail-label">Who is this for?</p>
+            <p class="detail-value">Beginners &amp; Github learners</p>
+          </div>
+          <div class="detail-card">
+            <p class="detail-label">Cost</p>
+            <p class="detail-value">Free</p>
+          </div>
+          <div class="detail-card">
+            <p class="detail-label">Location</p>
+            <p class="detail-value">In-person (details sent after registration)</p>
+          </div>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#register">Register for the Workshop</a>
+          <p class="microcopy">Takes about 20 seconds. No prior experience required.</p>
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="site-main">
+      <div class="container">
+        <section class="panel" aria-labelledby="learn-title">
+          <h2 id="learn-title">What you’ll learn (in 2 hours)</h2>
+          <ul class="bullets">
+            <li><strong>How Git works</strong> (what it tracks, why it helps, and what “version control” really means)</li>
+            <li><strong>How GitHub fits in</strong> (repos, remotes, pushing vs pulling)</li>
+            <li>The <strong>core workflow</strong> you’ll use for class projects: clone → edit → add → commit → push</li>
+            <li>Beginner-friendly commands: <code>status</code>, <code>add</code>, <code>commit</code>, <code>push</code>, <code>pull</code></li>
+            <li><strong>Branches</strong> for working safely (and when you can skip them)</li>
+            <li>How to avoid common mistakes (and what to do when you see scary messages)</li>
+          </ul>
+        </section>
+
+        <section class="panel" aria-labelledby="fit-title">
+          <h2 id="fit-title">This workshop is for you if…</h2>
+          <ul class="bullets">
+            <li>You’ve used Git once or twice but it still feels unclear</li>
+            <li>You want a repeatable setup for class assignments and group projects</li>
+            <li>You’ve heard “commit early, commit often” but don’t know what counts as a good commit</li>
+            <li>You want to stop “saving_final_v7_reallyfinal.zip” forever</li>
+          </ul>
+        </section>
+
+        <section class="panel" aria-labelledby="prepare-title">
+          <h2 id="prepare-title">What to bring</h2>
+          <ul class="bullets">
+            <li>A laptop (Windows, macOS, or Linux)</li>
+            <li>A GitHub account (free). If you don’t have one yet, we’ll help you make it.</li>
+            <li>Optional: a current class project you’d like to put on GitHub</li>
+          </ul>
+        </section>
+
+        <section id="register" class="panel panel-accent" aria-labelledby="register-title">
+          <h2 id="register-title">Register</h2>
+          <p class="assistive">
+            Fill out the form below to reserve a spot. Location details will be emailed after registration.
+          </p>
+
+          <form class="form" action="#" method="post" aria-describedby="privacy-note">
+            <div class="field">
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required />
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+            </div>
+
+            <div class="field">
+              <label for="experience">Your Git experience</label>
+              <select id="experience" name="experience" required>
+                <option value="" selected disabled>Select one…</option>
+                <option value="new">Brand new</option>
+                <option value="some">I’ve used it a couple times</option>
+                <option value="stuck">I use it, but I get stuck often</option>
+              </select>
+            </div>
+
+            <button class="btn btn-primary btn-wide" type="submit">
+              Register for the Workshop
+            </button>
+
+            <p id="privacy-note" class="microcopy">
+              We’ll only use your email to send workshop location details and a reminder.
+            </p>
+          </form>
+        </section>
+
+        <section class="panel" aria-labelledby="faq-title">
+          <h2 id="faq-title">Quick FAQs</h2>
+
+          <div class="faq">
+            <h3>Do I need to install anything?</h3>
+            <p>
+              It helps if you have Git installed, but it’s okay if you don’t—we’ll share setup steps at the start.
+            </p>
+
+            <h3>Will this cover merge conflicts?</h3>
+            <p>
+              We’ll show what they are and how to avoid the most common causes. If time allows, we’ll do a short demo.
+            </p>
+
+            <h3>Is this only for CS majors?</h3>
+            <p>
+              No. Git is useful for any class project where you want clean versions and easy collaboration.
+            </p>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p class="footer-text">
+          Questions? Email <a href="mailto:workshops@example.edu">workshops@example.edu</a>
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
